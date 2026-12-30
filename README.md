@@ -176,6 +176,16 @@ For the OCR, change the image path at the bottom of `paddle2x.py` to one of the 
 python App/backend/current/paddle2x.py
 ```
 
+The Gemini experiment in `Voice-Move Python/Main.py` needs your own API key from [Google AI Studio](https://aistudio.google.com/apikey). Set it in your terminal first:
+
+```bash
+pip install google-generativeai
+export GEMINI_API_KEY="your-key"      # Windows PowerShell: $env:GEMINI_API_KEY="your-key"
+python "Voice-Move Python/Main.py"
+```
+
+Never put a key in the code or commit it.
+
 ## Folder Structure
 
 ```
