@@ -20,3 +20,14 @@ Notes
 note-to-reviewer.txt
 nvidia.py
 
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+.claude/settings.local.json
+
+# Editor history exports (they can contain old copies of keys)
+.history/
+/History/
+History*.zip
